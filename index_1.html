@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letícia Ferreira · Jornalista</title>
+<meta name="theme-color" content="#1e3a8a">
+<meta name="description" content="Letícia Ferreira, jornalista multimídia. Jornalismo digital, vídeo e reportagem sobre política, gênero e raça.">
+<meta property="og:title" content="Letícia Ferreira · Jornalista">
+<meta property="og:description" content="Jornalista com experiência em jornalismo digital, reportagem e vídeo. Editora no G1, ex-produtora do UOL.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf6ea; --bg2:#f3ead7; --ink:#0f1b33; --muted:#5b6475; --line:#e6dcc4;
+  --accent:#1e3a8a; --accent-ink:#fff; --card:#fffdf7;
+  --serif:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --maxw:1080px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a1628; --bg2:#0f1f38; --ink:#eaf1fb; --muted:#9db0cb; --line:#1e3354; --accent:#60a5fa; --accent-ink:#0a1628; --card:#0f1f38}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* azul */
+.hero{background:linear-gradient(180deg,#f3ead7 0%,transparent 70%)}
+@media (prefers-color-scheme:dark){.hero{background:linear-gradient(180deg,#12294d 0%,transparent 70%)}}
+.btn{border-color:var(--accent);color:var(--accent)}
+.btn.primary{color:var(--accent-ink)}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-family:var(--serif);font-weight:600;font-size:1.1rem;text-decoration:none;white-space:nowrap}
+.nav nav{display:flex;gap:22px;align-items:center}
+.nav nav a{font-size:.9rem;text-decoration:none;color:var(--muted);transition:color .2s}
+.nav nav a:hover,.nav nav a.on{color:var(--ink)}
+@media(max-width:760px){.nav nav a{display:none}}
+
+/* hero */
+.hero{padding:clamp(64px,12vw,140px) 0 clamp(56px,9vw,100px)}
+.eyebrow{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.8rem,9vw,6rem);line-height:1.02;letter-spacing:-.025em;margin:14px 0 24px}
+.lead{font-size:clamp(1.1rem,2.2vw,1.4rem);max-width:700px;color:var(--ink);line-height:1.55}
+.lead+.lead{margin-top:14px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.92rem;border:1px solid var(--ink);transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:56px}
+.stats div{background:var(--card);padding:22px 20px}
+.stats b{display:block;font-family:var(--serif);font-size:2rem;line-height:1.1}
+.stats span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
+section.alt{background:var(--bg2)}
+.kicker{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h2{font-family:var(--serif);font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.1;letter-spacing:-.015em;margin:8px 0 32px}
+h3{font-family:var(--serif);font-size:1.25rem;line-height:1.25}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr;gap:40px}
+@media(min-width:900px){.about{grid-template-columns:1.4fr 1fr;gap:64px}}
+.prose p{margin-bottom:1.1em;color:var(--ink);max-width:62ch}
+.prose p:first-child{font-size:1.15rem}
+.facts{display:grid;gap:14px;align-content:start}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.fact small{display:block;color:var(--accent);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.fact p{font-size:.95rem;line-height:1.5}
+
+/* timeline */
+.tl{list-style:none;padding:0;border-left:2px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 30px 28px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl small{color:var(--muted);font-size:.82rem}
+.tl p{color:var(--muted);margin-top:4px;max-width:64ch;font-size:.97rem}
+
+/* videos */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.player{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;border:0;width:100%;padding:0;display:block}
+.player img{width:100%;height:100%;object-fit:cover;opacity:.88;transition:opacity .25s,transform .4s}
+.player:hover img{opacity:1;transform:scale(1.03)}
+.player::after{content:"";position:absolute;inset:50% auto auto 50%;width:64px;height:64px;transform:translate(-50%,-50%);border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/32px no-repeat;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player.playing{cursor:default}.player.playing::after{display:none}
+.vbody{padding:16px 18px 18px;font-size:.93rem;display:flex;flex-direction:column;gap:6px;flex:1}
+.vbody p{color:var(--muted)}
+.vbody a{color:var(--accent);font-weight:600;text-decoration:none}
+.vbody a:hover{text-decoration:underline}
+
+/* article cards */
+.group+.group{margin-top:48px}
+.group h3{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.group h3 span{font-family:var(--sans);font-size:.8rem;color:var(--muted);font-weight:400}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{display:flex;flex-direction:column;justify-content:space-between;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 10px 28px -14px rgba(0,0,0,.35)}
+.card b{font-family:var(--serif);font-weight:600;font-size:1.05rem;line-height:1.3}
+.card em{font-style:normal;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.card em i{font-style:normal;color:var(--accent);transition:transform .2s}
+.card:hover em i{transform:translateX(4px)}
+.card p{font-size:.85rem;color:var(--muted);line-height:1.45}
+
+.repub{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.repub div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.repub h4{font-family:var(--serif);font-size:1.05rem;color:var(--accent);margin-bottom:8px}
+.repub a{display:block;padding:8px 0;border-top:1px solid var(--line);font-size:.92rem;text-decoration:none;line-height:1.4}
+.repub a:first-of-type{border-top:0}
+.repub a:hover{color:var(--accent)}
+
+/* contact / footer */
+.contact{text-align:center}
+.contact h2{margin-bottom:12px}
+.contact p{color:var(--muted);margin-bottom:28px}
+.contact .cta{justify-content:center}
+footer{padding:28px 0;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted);text-align:center}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Letícia Ferreira</a>
+    <nav>
+      <a href="#sobre"><span>Sobre mim</span></a>
+      <a href="#trajetoria"><span>Trajetória</span></a>
+      <a href="#video"><span>Vídeo</span></a>
+      <a href="#reportagens"><span>Reportagens</span></a>
+      <a href="#contato"><span>Contato</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow"><span>Jornalista</span></p>
+    <h1>Letícia Ferreira</h1>
+    <p class="lead">Sou jornalista com mais de 7 anos de experiência em jornalismo diário em ambientes digitais. Atuo como editora temporária no G1, trabalhando com a revisão de reportagem e sugestão de conteúdo para as 57 afiliadas do portal pelo Brasil.</p>
+    <p class="lead">Por quase 6 anos, fui produtora do Canal UOL, trabalhando com programas de economia, tecnologia e comportamento. Também estive na equipe de produção do jornal diário UOL News na mesma empresa.</p>
+    <div class="cta">
+      <a class="btn primary" href="#video"><span>Ver trabalhos em vídeo</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/letiicia-ferreira/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section id="sobre" class="alt">
+  <div class="wrap about">
+    <div class="rv">
+      <p class="kicker"><span>Sobre mim</span></p>
+      <h2><span>Reportagem, vídeo e edição para o digital</span></h2>
+      <div class="prose">
+        <p>Sou jornalista com experiência em jornalismo digital, trabalhando com reportagem e vídeo. Atualmente, sou editora temporária no G1, portal de notícias do grupo Globo. Cuido da edição de conteúdo das 57 afiliadas espalhadas pelo Brasil, focada em revisão de texto e curadoria de conteúdos com capacidade para gerar audiência.</p>
+        <p>Trabalhei por cinco anos e meio no UOL, como produtora de vídeo, com foco em programas de negócios, tecnologia e comportamento. Durante três anos na mesma empresa, fui produtora do jornal ao vivo UOL News. Entre as minhas principais tarefas estavam a apuração de informações sobre a política nacional e o contato com políticos e autoridades.</p>
+        <p>Além do UOL News, também produzi o programa Análise da Notícia, apresentado pelos jornalistas José Roberto de Toledo e Kennedy Alencar.</p>
+        <p>Sou Fellow do Dart Center for Journalism and Trauma '23, vinculado à Universidade de Columbia. Participei do programa de Treinamento em Jornalismo Diário da Folha de S.Paulo (2021), no primeiro programa para profissionais negros, e também estive no programa de Treinamento em Jornalismo de Saúde (2019) do mesmo jornal.</p>
+        <p>Além da minha experiência no UOL, fui analista de conteúdo na Editora Trip. O meu trabalho como repórter está nas publicações de Nova Escola, Gestão Escolar, Projeto Draft, The Intercept, UOL e Marie Claire. Colaborei com a Think Eva em conteúdos digitais para o projeto Ela faz história, do Facebook.</p>
+      </div>
+      
+    </div>
+    <aside class="facts rv">
+      <div class="fact"><small><span>Atualmente</span></small><p>Editora temporária no G1 (grupo Globo)</p></div>
+      <div class="fact"><small><span>Programas e bolsas</span></small><p>Dart Center for Journalism and Trauma · Columbia University (2023)<br>Folha de S.Paulo · <span>Treinamento em Jornalismo Diário (2021)</span><br>Folha de S.Paulo · <span>Treinamento em Jornalismo de Saúde (2019)</span></p></div>
+      <div class="fact"><small><span>Temas</span></small><p>Política, gênero e raça · negócios, tecnologia e comportamento</p></div>
+    </aside>
+  </div>
+</section>
+
+<!-- TRAJETÓRIA -->
+<section id="trajetoria">
+  <div class="wrap">
+    <p class="kicker rv"><span>Trajetória</span></p>
+    <h2 class="rv"><span>Onde já atuei</span></h2>
+    <ol class="tl rv">
+      <li><h3>G1 · Grupo Globo</h3><small>Atual · Editora temporária</small>
+        <p>Edição de conteúdo das 57 afiliadas pelo Brasil, com foco em revisão de texto e curadoria de conteúdos com capacidade de gerar audiência.</p>
+        </li>
+      <li><h3>UOL</h3><small>Produtora de vídeo · cerca de 5 anos e meio</small>
+        <p>Programas de negócios, tecnologia e comportamento no Canal UOL. Por três anos, produtora do jornal ao vivo UOL News, com apuração de política nacional e contato com políticos e autoridades. Também produziu o programa Análise da Notícia, com José Roberto de Toledo e Kennedy Alencar.</p>
+        </li>
+      <li><h3>Dart Center for Journalism and Trauma</h3><small>Fellow · 2023 · Columbia University</small></li>
+      <li><h3>Folha de S.Paulo</h3><small>Treinamento em Jornalismo Diário (2021) · Treinamento em Jornalismo de Saúde (2019)</small>
+        <p>O programa de 2021 foi o primeiro voltado a profissionais negros.</p></li>
+      <li><h3>Editora Trip</h3><small>Analista de conteúdo</small></li>
+      <li><h3>AzMina</h3><small>Repórter</small>
+        <p>Revista digital feminista independente.</p></li>
+      <li><h3>Think Eva</h3><small>Conteúdo digital · projeto "Ela faz história" (Facebook)</small></li>
+    </ol>
+  </div>
+</section>
+
+<!-- VÍDEO -->
+<section id="video" class="alt">
+  <div class="wrap">
+    <p class="kicker rv"><span>Vídeo</span></p>
+    <h2 class="rv"><span>Produção para o Canal UOL</span></h2>
+    <div class="group rv"><h3>Política</h3><div class="vgrid" id="vgrid-politica"></div></div>
+    <div class="group rv"><h3>Tecnologia e negócios</h3><div class="vgrid" id="vgrid-negocios"></div></div>
+  </div>
+</section>
+
+<!-- REPORTAGENS -->
+<section id="reportagens">
+  <div class="wrap">
+    <p class="kicker rv"><span>Reportagens</span></p>
+    <h2 class="rv"><span>Publicações selecionadas</span></h2>
+
+    <div class="group rv"><h3>AzMina <span>Publicações na AzMina</span></h3><div class="cards" id="azmina"></div></div>
+
+    <div class="group rv"><h3>Projeto Draft &amp; TPM (Editora Trip)</h3><div class="cards" id="outros"></div></div>
+
+    <div class="group rv"><h3><span style="font-size:inherit;color:inherit;font-family:inherit">Republicações</span></h3>
+      <div class="repub">
+        <div><h4>Marie Claire</h4>
+          <a href="https://revistamarieclaire.globo.com/Mulheres-do-Mundo/noticia/2020/03/como-estao-enfermeiras-que-estao-na-linha-de-frente-contra-o-coronavirus.html" target="_blank" rel="noopener">Como estão as enfermeiras que estão na linha de frente contra o coronavírus</a>
+          <a href="https://revistamarieclaire.globo.com/Mulheres-do-Mundo/noticia/2020/04/temos-que-tirar-licoes-da-crise-para-combater-desigualdades-diz-uma-das-articuladoras-da-renda-emergencial-no-brasil.html" target="_blank" rel="noopener">“Temos que tirar lições da crise”, diz articuladora da renda emergencial no Brasil</a></div>
+        <div><h4>UOL</h4>
+          <a href="https://www.uol.com.br/universa/noticias/azmina/2020/04/30/diante-de-fotos-de-geladeiras-vazias-lideranca-feminina-distribui-marmitas.htm" target="_blank" rel="noopener">Diante de fotos de geladeiras vazias, liderança feminina distribui marmitas</a>
+          <a href="https://www.uol.com.br/universa/noticias/azmina/2020/04/16/temos-que-tirar-licoes-desta-crise-para-combater-desigualdades.htm" target="_blank" rel="noopener">"Temos que tirar lições desta crise para combater desigualdades"</a>
+          <a href="https://www.uol.com.br/universa/noticias/azmina/2020/06/03/apenas-55-dos-hospitais-que-oferecem-aborto-legal-atendem-na-pandemia.htm" target="_blank" rel="noopener">Apenas 55% dos hospitais que oferecem aborto legal atendem na pandemia</a></div>
+        <div><h4>The Intercept</h4>
+          <a href="https://theintercept.com/2020/04/20/coronavirus-evitar-gravidez-mas-cortam-contraceptivos/" target="_blank" rel="noopener">Coronavírus: Serviços de saúde cortam contraceptivos quando mulheres mais precisam evitar gravidez</a></div>
+        <div><h4>Folha de S.Paulo</h4>
+          <a href="https://www1.folha.uol.com.br/equilibrioesaude/2020/03/alem-de-longas-jornadas-enfermeiras-enfrentam-falta-de-protocolo-e-de-equipamentos-de-protecao.shtml" target="_blank" rel="noopener">Além de longas jornadas, enfermeiras enfrentam falta de protocolo e de equipamentos de proteção</a></div>
+      </div>
+    </div>
+
+    <div class="group rv"><h3><span style="font-size:inherit;color:inherit;font-family:inherit">Conteúdo para Think Eva</span> <span>Ela faz história · Facebook</span></h3>
+      <div class="cards">
+        <a class="card" href="https://shemeansbusiness.fb.com/stories/conheca-deborah-de-mari/" target="_blank" rel="noopener"><div><b>Conheça Déborah de Mari</b><p>Read the inspiring story of Déborah de Mari and read her advice on how to become a successful female leader.</p></div><em>Think Eva <i>→</i></em></a>
+        <a class="card" href="https://shemeansbusiness.fb.com/stories/conheca-ana-mattioni/" target="_blank" rel="noopener"><div><b>Ana Mattioni</b><p>Mad Woman</p></div><em>Think Eva <i>→</i></em></a>
+      </div>
+    </div>
+
+    <div class="group rv"><h3>Nova Escola / Gestão Escolar</h3>
+      <div class="cards">
+        <a class="card" href="https://novaescola.org.br/conteudo/18735/trabalho-com-competencias-socioemocionais-o-que-considerar-e-o-que-evitar" target="_blank" rel="noopener"><b>Trabalho com habilidades socioemocionais na escola: o que considerar e o que evitar</b><em>Nova Escola <i>→</i></em></a>
+        <a class="card" href="https://novaescola.org.br/conteudo/16022/deficit-de-atencao-professores-podem-fazer-a-diferenca-na-aprendizagem" target="_blank" rel="noopener"><b>Déficit de atenção: professores podem fazer a diferença na aprendizagem</b><em>Nova Escola <i>→</i></em></a>
+        <a class="card" href="https://gestaoescolar.org.br/conteudo/2286/ninguem-faz-escola-sozinho-diz-educadora-do-ano" target="_blank" rel="noopener"><div><b>Ninguém faz escola sozinho, diz Educadora do Ano</b><p>Em entrevista à NOVA ESCOLA GESTÃO, a coordenadora Joice Lamb conta os caminhos que trilhou para mobilizar a equipe para implementar projetos inovadores.</p></div><em>Gestão Escolar <i>→</i></em></a>
+        <a class="card" href="https://gestaoescolar.org.br/conteudo/2302/regimento-escolar-o-que-e-e-para-que-serve" target="_blank" rel="noopener"><b>Regimento escolar: o que é e para que serve</b><em>Gestão Escolar <i>→</i></em></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="alt">
+  <div class="wrap contact rv">
+    <p class="kicker"><span>Contato</span></p>
+    <h2><span>Vamos conversar?</span></h2>
+    <p><span>Me encontre nas redes profissionais.</span></p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/letiicia-ferreira/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Letícia Ferreira</div></footer>
+
+<script>
+(function(){
+  /* vídeos (carrega o player só no clique) */
+  var videos=[
+    {id:'pk1TZIlti20',cat:'negocios',link:'https://economia.uol.com.br/noticias/redacao/2025/11/06/ceo-da-tag-livros-sobre-modelo-de-negocionao-posso-me-inspirar-no-nubank.htm',
+      pt:'CEO da Tag Livros sobre modelo de negócio: "Não posso me inspirar no Nubank"'},
+    {id:'gHraMZxn3ls',cat:'negocios',link:'https://economia.uol.com.br/noticias/redacao/2025/10/23/nordestino-precisa-provar-que-e-bom-10-vezes-mais-diz-fundador-de-agencia.htm',
+      pt:'"Nordestino precisa provar que é bom 10 vezes mais", diz fundador de agência'},
+    {id:'eoJIpnIF7Hk',cat:'politica',pt:'Produção do estúdio em Brasília na posse presidencial de 2022'},
+    {id:'FBT3vkMW02Y',cat:'politica',pt:'Produção do pós-debate eleitoral em 2022'},
+    /* sem legenda no site original: classificação provisória (mude 'cat' para 'politica' ou 'negocios') */
+    {id:'jKHtASvym-g',cat:'negocios',pt:'Produção · Canal UOL'},
+    {id:'j420bzg8n9E',cat:'negocios',pt:'Produção · Canal UOL'},
+    {id:'umsDOhtEOWM',cat:'negocios',pt:'Produção · Canal UOL'},
+    {id:'Yvq8U4G534A',cat:'negocios',pt:'Produção · Canal UOL'}
+  ];
+  var vgrids={politica:document.getElementById('vgrid-politica'),negocios:document.getElementById('vgrid-negocios')};
+  videos.forEach(function(v){
+    var d=document.createElement('article');d.className='vid rv';
+    d.innerHTML='<button class="player" aria-label="Reproduzir vídeo" data-id="'+v.id+'"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg"></button>'+
+      '<div class="vbody"><p>'+v.pt+'</p>'+
+      (v.link?'<a href="'+v.link+'" target="_blank" rel="noopener"><span>Confira o texto produzido sobre o programa →</span></a>':'')+'</div>';
+    vgrids[v.cat].appendChild(d);
+  });
+  document.getElementById('video').addEventListener('click',function(e){
+    var b=e.target.closest('.player');if(!b||b.classList.contains('playing'))return;
+    b.classList.add('playing');
+    b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Vídeo"></iframe>';
+  });
+
+  /* cards de matérias */
+  function cards(el,list,src){
+    list.forEach(function(a){
+      var c=document.createElement('a');c.className='card';c.href=a[1];c.target='_blank';c.rel='noopener';
+      c.innerHTML='<b>'+a[0]+'</b><em>'+(a[2]||src)+' <i>→</i></em>';
+      el.appendChild(c);
+    });
+  }
+  var base='https://azmina.com.br/reportagens/';
+  cards(document.getElementById('azmina'),[
+    ['Mulheres ainda ocupam poucos espaços de liderança no Congresso',base+'mulheres-lideres-no-congresso/'],
+    ['Mulheres negras hackeiam a política brasileira',base+'mulheres-negras-hackeiam-a-politica/'],
+    ['Enfermeiras na linha de frente contra o coronavírus',base+'enfermeiras-na-linha-de-frente-contra-o-coronavirus/'],
+    ['“Feminismo não é Disneylândia”, diz Heloisa Buarque de Hollanda',base+'feminismo-nao-e-disneylandia-diz-heloisa-buarque-de-hollanda/'],
+    ['Pandemia dificulta acesso a contraceptivos',base+'pandemia-dificulta-acesso-a-contraceptivos-quando-mulheres-mais-precisam-evitar-gravidez/'],
+    ['Aborto legal na pandemia: só 55% dos hospitais seguem atendendo',base+'so-55-dos-hospitais-que-faziam-aborto-legal-seguem-atendendo-na-pandemia/'],
+    ['“Às vezes a mulher está com um nó engasgado na garganta e ninguém quer escutá-la”',base+'as-vezes-a-mulher-esta-com-um-no-engasgado-na-garganta-e-ninguem-quer-escuta-la/'],
+    ['"Após \'serial killers afetivos\', mulheres preferem ficar sozinhas"',base+'tia-ma-livro-relacionamento-abusivo/'],
+    ['Temos que tirar lições desta crise para combater desigualdades, diz Tatiana Roque',base+'nao-ha-volta-ao-normal-porque-ele-era-o-problema-temos-que-tirar-licoes-desta-crise-para-combater-desigualdades/'],
+    ['Matemática contra o coronavírus',base+'matematica-contra-o-coronavirus/'],
+    ['Grávidas e coronavírus: obstetras respondem dúvidas de gestantes',base+'gravidas-e-coronavirus-obstetras-respondem-duvidas-de-gestantes/'],
+    ['Movimentos de formação política preparam mulheres para as eleições 2020',base+'movimentos-de-formacao-politica-preparam-mulheres-para-as-eleicoes-2020/'],
+    ['"O BBB mostrou que quando é uma pessoa branca que fala sobre feminismo, as pessoas ouvem mais"',base+'bbb-feminismo-racismo-winnie-bueno/'],
+    ['Diante de fotos de geladeiras vazias, liderança feminina distribui marmitas em Paraisópolis',base+'diante-de-fotos-de-geladeiras-vazias-lideranca-feminina-distribui-marmitas-em-paraisopolis/']
+  ],'AzMina');
+  cards(document.getElementById('outros'),[
+    ['Primeira escola de maquiagem para pele negra do Brasil, a DaMata MakeUp quer educar o mercado da beleza','https://www.projetodraft.com/primeira-escola-de-maquiagem-para-pele-negra-do-brasil-a-damata-makeup-quer-educar-o-mercado-da-beleza/','Projeto Draft'],
+    ['Como cuidar melhor do seu dinheiro? Conversamos com 3 minas que manjam de finanças para te ajudar a economizar','https://revistatrip.uol.com.br/tpm/mulheres-e-dinheiro-dicas-para-cuidar-melhor-das-suas-financas','TPM'],
+    ['Os roteiros de Luh Maza: em "Sessão de terapia", ela fala de masculinidades negras e feminismo','https://revistatrip.uol.com.br/tpm/luh-maza-roteirista-de-sessao-de-terapia-fala-sobre-sua-transicao-cinema-e-representatividade','TPM']
+  ]);
+
+  /* animação de entrada + ano */
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+  }else{els.forEach(function(e){e.classList.add('in')})}
+
+  /* link ativo no menu */
+  var links=document.querySelectorAll('.nav nav a');
+  var secs=['sobre','trajetoria','video','reportagens','contato'].map(function(id){return document.getElementById(id)});
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,cur=-1;
+    secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
